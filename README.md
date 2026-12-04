@@ -40,7 +40,7 @@ version.
 - `charly.yml` — the `yay:` candy entity (the per-distro packages, the download
   `run:` step, the `check:` assertions) and the embedded `yay-skill:` skill
   entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
